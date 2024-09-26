@@ -7,3 +7,7 @@ e.g. https://github.com/msg-systems/jpowermonitor/releases/download/release-1-2-
 Start the agent using the demo project like this:
 
 `java -javaagent:.\build\libs\jpowermonitor-<version>-all.jar[=path-to-jpowermonitor.yaml] -jar .\build\libs\jpowermonitor-demo-<version>.jar [runtimeSeconds] [cpuThreads]`
+
+For example for version 1.2.0
+
+`java -javaagent:.\build\libs\jpowermonitor-1.2.0-all.jar -jar .\build\libs\jpowermonitor-demo-1.2.0.jar 60 8`
