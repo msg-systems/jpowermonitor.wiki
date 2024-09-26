@@ -1,7 +1,7 @@
 The demo project can be built using the gradle command:
 `gradlew shadowJarDemo`
 
-You may also find the demo project compiled under [the releases section](https://github.com/msg-systems/jpowermonitor/releases/): 
+You may also find the demo project compiled under Assets in [the releases section](https://github.com/msg-systems/jpowermonitor/releases/): 
 e.g. https://github.com/msg-systems/jpowermonitor/releases/download/release-1-2-0/jpowermonitor-demo-1.2.0.jar
 
 Start the agent using the demo project like this:
