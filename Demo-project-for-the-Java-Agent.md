@@ -1,4 +1,5 @@
-The demo project can be downloaded here.
+The demo project can be built using the gradle command:
+`gradlew shadowJarDemo`
 
 Start the agent using the demo project like this:
 
