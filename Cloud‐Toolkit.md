@@ -1,6 +1,6 @@
 jPowerMonitor cannot read out the power consumption, e.g. of the CPU or the entire system, itself, but is dependent on a measurement backend with a REST or CSV interface. 
 
-This is not a problem on physical computers, as tools such as [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) are available under Windows or [Running Average Power Limit(RAPL)](https://sustainable-computing.io/design/kepler-energy-sources/)) under Linux.
+This is not a problem on physical computers, as tools such as [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) are available under Windows or [Running Average Power Limit(RAPL)](https://sustainable-computing.io/design/kepler-energy-sources/) under Linux.
 The Cloud Toolkit extension for jPowerMonitor aims to improve the transparency of energy consumption in the cloud. 
 
 # CPU power consumption estimation
