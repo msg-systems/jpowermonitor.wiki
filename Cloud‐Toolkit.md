@@ -48,4 +48,5 @@ topk(5, sort_desc(sum by(method) (jPowerMonitor_energy_per_method_filtered{job=~
 
 All the metrics and their attributes listed above can be accessed via PromQL.
 Grafana already offers a range of preconfigured dashboards for the JMX exporter to visualize the JVM standard metrics.
+
 See e.g. [Example for a Grafana JVM standard metrics-Dashboard](https://grafana.com/grafana/dashboards/3066-jvm/)
