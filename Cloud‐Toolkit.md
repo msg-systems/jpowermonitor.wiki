@@ -20,3 +20,21 @@ There are various tables on the internet for cloud platforms, from which the val
 For a CO2eq consumption that is automatically and correctly converted by jPowerMonitor from the energy estimate data, the electricity mix (“carbonDioxideEmissionFactor”, see 9) at the location of the cloud data center must also be specified.
 A detailed description of the configuration can be found in the [README.md](https://github.com/msg-systems/jpowermonitor/blob/main/README.md) file.
 
+# Prometheus interface
+Since version 1.2.0 of the jPowerMonitor Java agent, users can publish power and energy values as well as the calculated CO2 consumption of applications via a Prometheus interface.
+
+To avoid sending too many values, only the values for the filtered methods are currently sent to Prometheus. If, for example, the measurement data for internal Java or Spring Boot methods is to be included, the corresponding namespaces (e.g. “java.lang”, “org.springframework”) must be added to the filter configuration.
+
+In the configuration of the jPowerMonitor Java agent, there is now a “monitoring” section with the currently only specification “prometheus”. Here the writing of the filtered values to the Prometheus interface can be switched on (“enabled” flag), and the http port (“httpPort” setting) on which the data is published to Prometheus can be set. You can also define an interval in seconds after which the energy values are written to Prometheus again (“writeEnergyIntervalInS”) and specify whether you also want to publish the general JVM metrics (“publishJvmMetrics”). 
+These contain information about the Java Virtual Machine used, the garbage collector, loaded classes and main memory consumption. 
+
+The Prometheus interface offers the following metrics:
+- jPowerMonitor_power_per_method_filtered: Current values per method (W)
+- jPowerMonitor_energy_per_method_filtered: Energy values per method (J)
+- jPowerMonitor_co2_per_method_filtered: CO2 values per method (gCO2eq)
+
+All published values contain the following attributes:
+- pid - the process Id of the application being measured
+- thread - the thread id of the thread in which the current method is running
+- method - the method that is being measured
+- job - fixed to “jPowerMonitor”
