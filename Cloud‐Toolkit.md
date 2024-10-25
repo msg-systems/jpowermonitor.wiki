@@ -46,6 +46,8 @@ The metrics can be visualized with the help of Grafana.
 For example, the following PromQL ([Prometheus Query Language](https://prometheus.io/docs/prometheus/latest/querying/basics/)) expression can be used to determine the top 5 most energy-hungry methods and display them in a bar chart in Grafana, for example:
 topk(5, sort_desc(sum by(method) (jPowerMonitor_energy_per_method_filtered{job=~“jPowerMonitor”})))
 
+An example dashboard can be found [here](https://github.com/msg-systems/jpowermonitor/blob/main/src/main/resources/jPowerMonitor-grafana-dashboard_v2024-07-25.json).
+
 All the metrics and their attributes listed above can be accessed via PromQL.
 Grafana already offers a range of preconfigured dashboards for the JMX exporter to visualize the JVM standard metrics.
 
