@@ -27,8 +27,9 @@
 * Resource consumption
 	- CPU/RAM/memory/network: optimization through profiler and SQL Explain Plans
 	- Monitoring is implemented
-*  DevOps and operation
+* DevOps and operation
 	- DevOps pipeline is optimized in terms of energy consumption
 	- Container-based platform with intelligent, dynamic scaling is utilized
 	- Resources are optimally utilized (CPU, RAM, memory, network, GPU, ...)
+* Targeted use of artificial intelligence with energy needs in mind
 * Specific green coding NFRs are taken into account
